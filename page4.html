@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Raksha Bandhan ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page page-four">
+
+    <div id="confetti"></div>
+
+    <div class="floating-hearts">
+        <span>💗</span>
+        <span>🌸</span>
+        <span>✨</span>
+        <span>💖</span>
+        <span>🌷</span>
+        <span>💕</span>
+        <span>🎀</span>
+    </div>
+
+    <main class="final">
+
+        <div class="big-rakhi">
+            🎀
+        </div>
+
+        <div class="sparkles">✨ ✨ ✨</div>
+
+        <h1>Happy Raksha Bandhan!</h1>
+
+        <h2>Hetvi Didi ❤️</h2>
+
+        <div class="final-card">
+
+            <p class="big-message">
+                No matter where life takes us,
+                you'll always be my special Didi. 🥰
+            </p>
+
+            <p>
+                Thank you for all the love,
+                laughter, advice, fights,
+                and unforgettable memories.
+            </p>
+
+            <div class="love">
+                Love you loads! 🫶
+            </div>
+
+        </div>
+
+        <p class="ending">
+            Made especially for Hetvi Didi 🌸
+        </p>
+
+        <a href="index.html" class="btn">
+            Replay the Surprise 🔄
+        </a>
+
+    </main>
+
+    <script>
+        const confettiContainer = document.getElementById("confetti");
+
+        const emojis = ["💖", "💕", "✨", "🌸", "🎀", "❤️", "🌷"];
+
+        for (let i = 0; i < 80; i++) {
+
+            const piece = document.createElement("span");
+
+            piece.innerHTML =
+                emojis[Math.floor(Math.random() * emojis.length)];
+
+            piece.style.left = Math.random() * 100 + "vw";
+            piece.style.animationDelay =
+                Math.random() * 4 + "s";
+
+            piece.style.fontSize =
+                (12 + Math.random() * 18) + "px";
+
+            confettiContainer.appendChild(piece);
+        }
+    </script>
+
+</body>
+</html>
